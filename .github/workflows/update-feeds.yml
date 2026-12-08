@@ -2,8 +2,8 @@ name: Update latest videos
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes (GitHub may delay runs a little)
-  workflow_dispatch:          # manual run button in the Actions tab
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
