@@ -5,7 +5,7 @@ Static single-page site (HTML/CSS/JS) για GitHub Pages. Δεν χρειάζε
 ## Τοπική προβολή στο WebStorm
 
 Άνοιξε το `index.html` και πάτα το εικονίδιο του browser (built-in server).
-Μην το ανοίξεις με διπλό κλικ από τον explorer: το `fetch()` του `data/youtube.json` δεν δουλεύει από `file://`.
+Μην το ανοίξεις με διπλό κλικ από τον explorer: το `fetch()` του `data` δεν δουλεύει από `file://`.
 
 ## Δομή
 
@@ -59,4 +59,4 @@ npm run update
 
 Τα 4 polaroid είναι στο `index.html` (section `#topics`). Κάθε κουμπί έχει `data-playlist="<ID>"`,
 δηλαδή το κομμάτι μετά το `list=` του link της playlist. Για να αλλάξεις φωτογραφία, αντικατάστησε το
-αρχείο στο `assets/themes/` (τετράγωνο, ~720×720).
+αρχείο στο `assets` (τετράγωνο, ~720×720).
