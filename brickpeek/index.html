@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BrickPeek | LEGO News, Leaks, Reviews and More!</title>
+  <meta name="description" content="BrickPeek is a LEGO YouTube channel with the latest news, leaks, rankings and reviews for Ninjago, Friends, Elves, Dreamzzz and more.">
+  <meta name="theme-color" content="#00005e">
+  <link rel="canonical" href="https://brickpeek.eu/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BrickPeek">
+  <meta property="og:title" content="BrickPeek | LEGO News, Leaks, Reviews and More!">
+  <meta property="og:description" content="Build. Review. Analyze. Early looks at upcoming LEGO sets, honest reviews and rankings.">
+  <meta property="og:url" content="https://brickpeek.eu/">
+  <meta property="og:image" content="https://brickpeek.eu/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Figtree:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="dots" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="BrickPeek home">
+        <img src="assets/logo.png" width="40" height="40" alt="">
+        <span>BrickPeek</span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#videos">Videos</a>
+        <a href="#topics">Themes</a>
+        <a href="#follow">Follow</a>
+        <a class="btn btn-gold" href="https://www.youtube.com/channel/UCDTCk4xo5uncOos96sDbcrA?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="player" id="player" aria-live="polite">
+          <div class="player-frame skeleton"></div>
+          <p class="player-caption"><span class="tag">Latest video</span> <span id="player-title">Loading…</span></p>
+        </div>
+
+        <div class="about">
+          <h1>LEGO News, Leaks, Reviews and More!</h1>
+          <p>Welcome to my LEGO YouTube channel! Here you&rsquo;ll find the latest LEGO news, leaks, rankings and reviews, all focused on your favorite LEGO themes like Ninjago, Friends, Elves, Dreamzzz and many more.</p>
+          <p>Get early looks at upcoming sets, watch quick and fun reviews, set wave breakdowns, comparisons and top 10 rankings, and join me for the occasional custom build and deep dive.</p>
+          <p>I hope you like my content, and I appreciate every one of you so much. Subscribe and turn on notifications so you never miss a video. Let&rsquo;s get building!</p>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://www.youtube.com/channel/UCDTCk4xo5uncOos96sDbcrA?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+            <a class="btn btn-ghost" href="https://www.youtube.com/@BrickPeek" target="_blank" rel="noopener">Visit the channel</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="uploads" id="videos" aria-labelledby="uploads-title">
+      <div class="wrap">
+        <h2 id="uploads-title">Recent uploads</h2>
+        <div class="studs" aria-hidden="true"></div>
+        <div class="strip" id="strip"></div>
+      </div>
+    </section>
+
+    <section class="topics" id="topics" aria-labelledby="topics-title">
+      <div class="wrap">
+        <h2 id="topics-title">Explore by theme</h2>
+        <div class="studs" aria-hidden="true"></div>
+        <p class="lead">Pick a theme to start its playlist right here.</p>
+        <ul class="polaroids">
+          <li>
+            <button class="polaroid" type="button" data-playlist="PLCy6vBf3zMqCtAQC-DzGyHJIujjGC55a9" data-title="Ninjago" aria-label="Play the Ninjago playlist">
+              <span class="photo"><img src="assets/themes/ninjago.webp" width="720" height="720" loading="lazy" alt=""><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg></span></span>
+              <span class="name">Ninjago</span>
+            </button>
+          </li>
+          <li>
+            <button class="polaroid" type="button" data-playlist="PLCy6vBf3zMqDlafv0rGha27geZeeQNuVC" data-title="Friends" aria-label="Play the Friends playlist">
+              <span class="photo"><img src="assets/themes/friends.webp" width="720" height="720" loading="lazy" alt=""><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg></span></span>
+              <span class="name">Friends</span>
+            </button>
+          </li>
+          <li>
+            <button class="polaroid" type="button" data-playlist="PLCy6vBf3zMqAfw8cD0hWrp0KZxhb7yf29" data-title="Dreamzzz" aria-label="Play the Dreamzzz playlist">
+              <span class="photo"><img src="assets/themes/dreamzzz.webp" width="720" height="720" loading="lazy" alt=""><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg></span></span>
+              <span class="name">Dreamzzz</span>
+            </button>
+          </li>
+          <li>
+            <button class="polaroid" type="button" data-playlist="PLCy6vBf3zMqC0dBsWcTTte1NKbOcKoIQm" data-title="Elves" aria-label="Play the Elves playlist">
+              <span class="photo"><img src="assets/themes/elves.webp" width="720" height="720" loading="lazy" alt=""><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg></span></span>
+              <span class="name">Elves</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="follow" id="follow" aria-labelledby="follow-title">
+      <div class="wrap">
+        <h2 id="follow-title">Follow BrickPeek everywhere</h2>
+        <p>Pick your favorite platform and never miss a build, a leak or a review.</p>
+
+        <ul class="socials">
+          <li class="social">
+            <a href="https://www.youtube.com/@BrickPeek" target="_blank" rel="noopener">
+              <span class="disc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </span>
+              <b>YouTube</b><small>@BrickPeek</small>
+            </a>
+          </li>
+          <li class="social">
+            <a href="https://www.instagram.com/brickpeek/" target="_blank" rel="noopener">
+              <span class="disc">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <b>Instagram</b><small>@brickpeek</small>
+            </a>
+          </li>
+          <li class="social">
+            <a href="https://www.tiktok.com/@brickpeek" target="_blank" rel="noopener">
+              <span class="disc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+              </span>
+              <b>TikTok</b><small>@brickpeek</small>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div class="foot-brand">
+        <img src="assets/logo.png" width="56" height="56" alt="BrickPeek logo">
+        <div>
+          <strong>BrickPeek</strong>
+          <span>Build &ndash; Review &ndash; Analyze</span>
+        </div>
+      </div>
+      <p class="legal">BrickPeek is an independent fan channel and is not sponsored or endorsed by the LEGO Group. LEGO, the LEGO logo, the Minifigure and NINJAGO are trademarks and copyrights of the LEGO Group. &copy; <span id="year">2026</span> BrickPeek.</p>
+    </div>
+  </footer>
+
+  <dialog class="player-dialog" id="playlist-dialog" aria-labelledby="dlg-title">
+    <div class="dlg-bar">
+      <h3 id="dlg-title">Playlist</h3>
+      <div class="dlg-actions">
+        <a class="btn btn-ghost" id="dlg-link" href="https://www.youtube.com/@BrickPeek" target="_blank" rel="noopener">Open on YouTube</a>
+        <button class="dlg-close" type="button" aria-label="Close playlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+      </div>
+    </div>
+    <div class="dlg-frame"></div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "brickpeek-site",
+  "private": true,
+  "scripts": {
+    "update": "node scripts/update-videos.mjs"
+  }
+}
